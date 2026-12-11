@@ -1,0 +1,12 @@
+{
+  "name": "not-my-patient-anymore",
+  "version": "0.1.0",
+  "description": "Not My Patient Anymore: A handoff is complete when someone accepts it.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/handoff"
+  ]
+}

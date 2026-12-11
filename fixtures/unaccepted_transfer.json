@@ -1,0 +1,17 @@
+{
+  "tenant_id": "hosp-med-01",
+  "subject_id": "synth-enc-702",
+  "policy_version": "handoff-policy-v2",
+  "feed_current": true,
+  "scope_complete": false,
+  "transfers": [
+    {
+      "id": "OBL-3",
+      "task": "Pending discharge echo",
+      "sender": "inpatient-team",
+      "receiver": "",
+      "accepted": false,
+      "accepted_at": null
+    }
+  ]
+}

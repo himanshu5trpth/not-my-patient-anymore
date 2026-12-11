@@ -1,0 +1,17 @@
+{
+  "name": "not-my-patient-anymore-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "not-my-patient-anymore",
+      "source": {
+        "source": "github",
+        "repo": "himanshu5trpth/not-my-patient-anymore"
+      },
+      "description": "Not My Patient Anymore: A handoff is complete when someone accepts it.",
+      "version": "0.1.0"
+    }
+  ]
+}

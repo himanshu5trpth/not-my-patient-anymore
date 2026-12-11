@@ -1,0 +1,25 @@
+{
+  "tenant_id": "hosp-med-01",
+  "subject_id": "synth-enc-701",
+  "policy_version": "handoff-policy-v2",
+  "feed_current": true,
+  "scope_complete": true,
+  "transfers": [
+    {
+      "id": "OBL-1",
+      "task": "Follow up evening BMP",
+      "sender": "day-hospitalist",
+      "receiver": "night-float",
+      "accepted": true,
+      "accepted_at": "2026-12-10T19:05:00Z"
+    },
+    {
+      "id": "OBL-2",
+      "task": "Check blood culture 48h",
+      "sender": "day-hospitalist",
+      "receiver": "night-float",
+      "accepted": false,
+      "accepted_at": null
+    }
+  ]
+}
